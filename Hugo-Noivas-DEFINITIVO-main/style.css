@@ -1,0 +1,263 @@
+body {     
+    padding: 0;     
+    margin: 0; 
+} 
+
+header{
+    position: relative;
+}
+
+header {
+    background-color: #ffffff; 
+    color: #fff;
+    padding: 1.5rem 0;
+}
+
+header {
+    position: relative; 
+}
+
+header .img {
+    position: absolute;
+    top: auto;
+    left: 10px;
+    width: clamp(40px, 20vw, 150px);
+    height: auto;
+    max-height: 125px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+
+.img {
+    border: 3px solid #fff;
+    object-fit: cover;
+    border-radius: 3%;
+    text-align: left;
+    padding: 0;
+}
+
+.img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#agendamento {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+#agendamento h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+#contatoForm {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+#contatoForm label {
+    font-weight: bold;
+    margin-top: 0.8rem;
+}
+
+#contatoForm input {
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#contatoForm input:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+#contatoForm button {
+    margin-top: 1.5rem;
+    padding: 0.8rem 1.5rem;
+    background-color: #4a90e2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#contatoForm button:hover {
+    background-color: #3a78c2;
+}
+
+#contatoForm button:active {
+    transform: scale(0.97);
+}
+
+#mensagem {
+    text-align: center;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.container-text-center {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.row-align-items-start {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 30px;
+    align-items: center;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.row-align-items-start a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 1.1rem;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.row-align-items-start a:visited {
+    color: #000000;
+}
+
+.row-align-items-start a:hover {
+    color: #bda587; 
+    border-bottom: 2px solid #bda587;
+    text-decoration: none;
+}
+
+#carrosselHugoNoivas {
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.carousel-item {
+    overflow: hidden;
+    position: relative;
+}
+
+.carousel-item img {
+    width: 100%;
+    object-position: center 30%;
+    aspect-ratio: 3 / 1;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    padding-top: 0;
+}
+
+.sub-titulo{     
+    font-family: Arial, Helvetica, sans-serif;     
+    font-size: 1.25rem;     
+    text-align: center;         
+    margin-bottom: 20px; 
+}  
+
+.home{     
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;     
+    font-size: 1.25rem;    
+    text-align: center;     
+    padding-bottom: 20px;     
+    padding-right: 40px;     
+    padding-left: 40px;     
+    margin: 20px; 
+}  
+
+.contato{     
+    font-family: Arial, Helvetica, sans-serif;     
+    font-size: 1.25rem;  
+    display: flex;
+    flex-direction: column;   
+    padding: 0;    
+    margin: 10;
+    width: 100%;
+    gap: 20px;
+    justify-content: center;   
+    align-items: center;      
+}  
+
+.contato_whats{     
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 1.25rem;      
+    display: flex;
+    flex-direction: column;   
+    gap: 8px;
+    padding: 0;
+    list-style: none;         
+    justify-content: center;   
+    align-items: center;       
+}
+
+.href{     
+    font-family: Arial, Helvetica, sans-serif;     
+    font-size: 1.25rem;     
+    text-align: center;                      
+    text-decoration: none;
+    color: inherit;
+}  
+
+.href a:visited {     
+    color: inherit;          
+}  
+
+.href a:active {     
+    color: inherit;             
+}  
+
+.href a {     
+    text-decoration: none;        
+    color: inherit;           
+}
+
+.footer{     
+    font-family: Arial, Helvetica, sans-serif;     
+    font-size: 1.25rem;     
+    text-align: center;    
+    background-color: #000000;        
+    color: #ffffff;                   
+    padding: 20px; 
+}  
+
+.footer a:visited {     
+    color: inherit;          
+}  
+
+.footer a:active {     
+    color: inherit;             
+}  
+
+.footer a {     
+    text-decoration: none;        
+    color: inherit;           
+}
+
+@media (max-width: 320px) {
+    header .img {
+        position: static;      
+        display: block;
+        margin: 0 auto 10px auto; 
+        width: 80px;
+    }
+}
